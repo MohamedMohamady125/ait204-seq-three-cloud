@@ -3,7 +3,7 @@
 **Name:** Mohamed Mohamady
 **Section:** CST-435, Search Engines and Data Mining Lecture & Lab
 **GitHub:** https://github.com/MohamedMohamady125/ait204-seq-three-cloud
-**Streamlit Cloud URL:** (deploying: link added here before submission)
+**Streamlit Cloud URL:** https://ait204-seq-three-cloud-cprwflk5yyzsnprp3q8dxr.streamlit.app
 **API URL (FastAPI tier):** https://api-production-a5ccc3a8.up.railway.app
 **Hosting note:** The FastAPI service runs on Railway instead of Render.com. My Render account was auto-suspended at signup before any deploy; an appeal is filed. A ready `render.yaml` deploys the identical Docker service to Render once the account is restored.
 **Supabase project ref:** `miegngdzxmipbnldwrbn` (tables in the dedicated `seq` schema; the free tier caps active projects at two, so this assignment shares the project with its own isolated schema)
